@@ -3,3 +3,6 @@ SE/
 
 # Supabase CLI の作業用ファイル
 supabase/.temp/
+
+# 2D 版プロトタイプ (公開しない)
+index2d.html
